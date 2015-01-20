@@ -16,10 +16,12 @@ Micro USB wall outlet for power
 
 16GB SD card
 
-Some sort of mounting system
+[3D Printed Raspberry Pi Camera Mount](http://www.thingiverse.com/thing:239268)
 
 ### Software:
 
 [Motion Detection via Camera](http://www.raspberrypi.org/forums/viewtopic.php?t=45235)
 
 [OpenCV](http://docs.opencv.org/index.html#)
+
+Python
