@@ -11,4 +11,4 @@ used sudo apt-get install to install
 * libopencv-dev
 * python-opencv
 
-
+Followed directions to install [OpenCV for Linux](http://docs.opencv.org/doc/tutorials/introduction/linux_install/linux_install.html)
